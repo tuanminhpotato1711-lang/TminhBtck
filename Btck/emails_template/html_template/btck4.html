@@ -1,0 +1,185 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-
+scale=1">
+<style>
+body {
+font-family: Arial, Helvetica, sans-serif;
+margin:0; padding:0;
+background: linear-gradient(120deg, #d0fffd, #fff2fe,
+#fffad6);
+background-size: 300% 300%;
+animation: gradientMove 12s ease infinite;}
+@keyframes gradientMove {
+0% { background-position: 0% 50%; }
+50% { background-position: 100% 50%; }
+100% { background-position: 0% 50%; }
+}
+.container {
+width:100%; max-width:680px;
+margin:24px auto;
+background:#ffffff;
+border-radius:8px;
+overflow:hidden;
+box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+.header {
+background:#0b74de;
+color:#fff;
+padding:18px 24px;
+position:relative;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo { font-weight:700; font-size:18px; }
+/* Ảnh thẻ học sinh */
+
+.student-photo {
+width:70px; height:70px;
+border-radius:8px;
+object-fit:cover;
+border:2px solid #fff;
+box-shadow:0 2px 6px rgba(255,255,255,0.3);
+}
+.content { padding:20px 24px; }
+.greeting { font-size:16px; margin-bottom:12px; }
+.summary {
+background:#f7fbff;
+border:1px solid #e6f0fb;
+padding:12px;
+border-radius:6px;
+margin-bottom:18px;
+}
+
+table { width:100%; border-collapse:collapse; margin-bottom:16px; }
+
+th, td {
+padding:10px 12px;
+text-align:left;
+border-bottom:1px solid #e9eef5;
+font-size:14px;
+}
+th { background:#f1f6fb; color:#0b4f8a; font-weight:600; }
+.grade-good { color:#0b8a3d; font-weight:700; }
+.grade-warning { color:#e09b00; font-weight:700; }
+.grade-bad { color:#d64545; font-weight:700; }
+.footer {
+font-size:13px; color:#777;
+padding:16px 24px;
+background:#fafafa;
+border-top:1px solid #eee;
+}
+.btn {
+display:inline-block;
+background:#0b74de; color:#fff;
+padding:10px 14px;
+border-radius:6px;
+text-decoration:none;
+
+font-weight:600;
+margin-top:8px;
+}
+@media (max-width:480px){
+.container { margin:12px; }
+th, td { padding:8px; }
+.header { flex-direction:column; gap:10px; }
+.student-photo { width:60px; height:60px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<div class="logo">[Thcs Mạc Đĩnh Chi / Lớp 6A1] — Báo cáo điểm</div>
+<!-- Ảnh thẻ học sinh -->
+<img class="student-photo" src="data:image/jpeg;base64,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"
+alt="Ảnh học sinh">
+</div>
+<div class="content">
+<p class="greeting">Xin chào <strong>Thầy Hưng</strong>,</p>
+<div class="summary">
+<p class="info"><strong>Lớp:</strong> {{ class_name }}&nbsp; | &nbsp;
+<strong>Học kỳ:</strong> {{ semester }}</p>
+<p class="info"><strong>Người báo cáo:</strong> {{teacher_name }}&nbsp; | &nbsp; <strong>Ngày:</strong> {{ report_date}}</p>
+</div>
+<p style="margin:0 0 8px 0; font-weight:600;">Bảng điểm chi
+tiết:</p>
+<table role="table">
+<thead>
+<tr>
+<th>Môn học</th>
+
+<th>Điểm giữa kỳ</th>
+<th>Điểm cuối kỳ</th>
+<th>Điểm trung bình</th>
+<th>Nhận xét</th>
+</tr>
+</thead>
+<tbody>
+{% for item in grades %}
+<tr>
+<td>{{ item.subject }}</td>
+<td>{{ item.mid_term }}</td>
+<td>{{ item.final }}</td>
+<td>
+{% if item.average >= 8.0 %}
+<span class="grade-good">{{
+'%.2f'|format(item.average) }}</span>
+{% elif item.average >= 5.0 %}
+<span class="grade-warning">{{
+
+'%.2f'|format(item.average) }}</span>
+
+{% else %}
+<span class="grade-bad">{{
+'%.2f'|format(item.average) }}</span>
+
+{% endif %}
+</td>
+<td>{{ item.comment or '-' }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+<p><strong>Điểm trung bình chung:</strong> <span
+style="font-weight:700;">{{ gpa }}</span></p>
+{% if advice %}
+<div style="background:#fff7e6; border:1px solid #ffe6b8;
+padding:12px; border-radius:6px; margin-top:10px;">
+
+<p style="margin:0; font-weight:600;">Gợi ý / Khuyến
+
+nghị:</p>
+
+<p style="margin:6px 0 0 0;">{{ advice }}</p>
+</div>
+{% endif %}
+<p style="margin-top:14px;">Nếu bạn có câu hỏi hoặc cần
+thảo luận chi tiết, vui lòng liên hệ giáo viên chủ nhiệm.</p>
+
+<a class="btn" href="{{ details_link }}">Xem chi tiết tại
+hệ thống</a>
+</div>
+<div class="footer">
+<div>Trường: <strong>{{ school_name }}</strong></div>
+<div style="margin-top:6px;">
+<strong>Địa chỉ:</strong>
+<a href="https://www.google.com/maps/search/?api=1&query={{
+school_address | urlencode }}"
+style="color:#0b74de; text-decoration:none;"
+target="_blank">
+{{ school_address }}
+</a>
+</div>
+<div style="margin-top:6px;">
+Đây là email tự động. Vui lòng không trả lời trực tiếp vào
+email này.
+</div>
+</div>
+</div>
+</body>
+</html>

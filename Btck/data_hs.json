@@ -1,0 +1,54 @@
+[
+  {
+    "email": "hngo0131@gmail.com",
+    "student_name": "Nguyễn Tuấn Minh",
+    "class_name": "6A1",
+    "semester": "Học Kỳ 1",
+    "teacher_name": "Đặng Thụy Hoàng Anh",
+    "report_date": "01/01/2026",
+    "school_name": "THCS Mạc Đĩnh Chi",
+    "school_address": "40A Chấn Hưng, Phường Tân Hòa, TP HCM",
+    "student_photo": "",
+    "grades": [
+      {
+        "subject": "Toán",
+        "mid_term": 10,
+        "final": 9.3,
+        "average": 9.6,
+        "comment": "Học tốt, chăm chỉ"
+      },
+      {
+        "subject": "KHTN",
+        "mid_term": 10,
+        "final": 7,
+        "average": 8.2,
+        "comment": "Cần làm bài cẩn thận hơn"
+      },
+      {
+        "subject": "Ngữ văn",
+        "mid_term": 8.5,
+        "final": 9,
+        "average": 8.8,
+        "comment": "Viết văn có tiến bộ"
+      },
+      {
+        "subject": "GDCD",
+        "mid_term": 8.5,
+        "final": 9.8,
+        "average": 9.3,
+        "comment": "Làm bài tốt"
+      },
+      {
+        "subject": "Tin học",
+        "mid_term": 10,
+        "final": 10,
+        "average": 10,
+        "comment": "Xuất sắc"
+      }
+    ],
+    "gpa": 9.5,
+    "advice": "Cần làm bài cẩn thận hơn",
+    "details_link": "",
+    "google_maps_link": ""
+  }
+]

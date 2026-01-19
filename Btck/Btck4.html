@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Giấy báo dự thi - ĐHQG HCM</title>
+<style>body {font-family: "Times New Roman", serif;background: #f4f4f4;padding: 20px;}.paper {width: 800px;margin: auto;background: white;padding: 40px;border: 1px solid #ccc;}.header{display: flex;align-items: center;margin-bottom: 20px;}.logo {width: 120px;margin-right: 20px;}.title{text-align: center;margin-top: 10px;}.title h1 {font-size: 26px;margin: 5px 0;text-transform: uppercase;}.title h2 {font-size: 18px;margin: 5px 0;font-weight: bold;}h3 {margin-top: 25px;border-bottom: 1px solid #000;padding-bottom: 5px;}table {width: 100%;border-collapse: collapse;margin-top: 10px;}td {padding: 6px 0;vertical-align: top;}.label {width: 180px;font-weight: bold;}.note{margin-top: 20px;color: red;font-size: 14px;}.barcode {margin-top: 30px;text-align: center; font-size: 20px;letter-spacing: 4px;}
+</style>
+</head>
+<body>
+<div class="paper">
+    <!-- HEADER -->
+    <div class="header">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRK9jMYGsnaTtHB6os9zXhgUP9DaiBqi1eow&s" class="logo" alt="logo dhqg hcm">
+        <div>
+            <strong>ĐẠI HỌC QUỐC GIA<br>TP. HỒ CHÍ MINH</strong>
+        </div>
+    </div>
+
+    <!-- TITLE -->
+    <div class="title">
+        <h1>GIẤY BÁO DỰ THI</h1>
+        <h2>KỲ THI ĐÁNH GIÁ NĂNG LỰC ĐHQG-HCM</h2>
+    </div>
+
+    <!-- THÔNG TIN DỰ THI -->
+    <h3>THÔNG TIN DỰ THI</h3>
+    <table>
+        <tr>
+            <td class="label">Số báo danh:</td>
+            <td>{{ sbd }}</td>
+        </tr>
+        <tr>
+            <td class="label">Ngày giờ thi:</td>
+            <td>{{ ngay_gio_thi}}</td>
+        </tr>
+        <tr>
+            <td class="label">Địa điểm thi:</td>
+            <td>{{ dia_diem_thi }}</td>
+        </tr>
+        <tr>
+            <td class="label">Phòng thi:</td>
+            <td>{{ phong_thi }}</td>
+        </tr>
+        <tr>
+            <td class="label">Mã hồ sơ:</td>
+            <td>{{ ma_ho_so }}</td>
+        </tr>
+    </table>
+
+    <!-- THÔNG TIN CÁ NHÂN -->
+<h3>THÔNG TIN CÁ NHÂN</h3>
+
+<div class="info-wrap">
+
+    <!-- BẢNG THÔNG TIN -->
+    <table class="info-table">
+        <tr>
+            <td class="label">Họ và tên:</td>
+            <td>{{ ho_ten }}</td>
+        </tr>
+        <tr>
+            <td class="label">Ngày sinh:</td>
+            <td>{{ ngay_sinh }}</td>
+        </tr>
+        <tr>
+            <td class="label">Giới tính:</td>
+            <td>{{ gioi_tinh }}</td>
+        </tr>
+        <tr>
+            <td class="label">Nơi sinh:</td>
+            <td>{{ noi_sinh }}</td>
+        </tr>
+        <tr>
+            <td class="label">Số CMND/CCCD:</td>
+            <td>{{ cccd }}</td>
+        </tr>
+    </table>
+
+    <!-- ẢNH THÍ SINH -->
+</div>
+<img src="https://danviet.ex-cdn.com/files/f1/upload/2-2019/images/2019-04-02/Vi-sao-Kha-Banh-tro-thanh-hien-tuong-dinh-dam-tren-mang-xa-hoi-khabanh-1554192528-width660height597.jpg" class="photo" alt="Ảnh thí sinh" 
+style="width:120px; height:160  px;float: right;; margin-top: -100px;">
+    <h3>THÔNG TIN LIÊN LẠC</h3>
+    <table>
+        <tr>
+            <td class="label">Địa chỉ:</td>
+            <td>{{ dia_chi }}</td>
+        </tr>
+        <tr>
+            <td class="label"> Số Điện thoại:</td>
+            <td>{{ dien_thoai}}</td>
+        </tr>
+        <tr>
+            <td class="label">Email:</td>
+            <td>{{ email }}</td>
+        </tr>
+    </table>
+
+    <!-- LƯU Ý -->
+    <div class="note">
+        <strong>Thí sinh cần lưu ý:</strong>
+        <ol>
+            <li>Thí sinh phải có mặt tại phòng thi đúng thời gian quy định.</li>
+            <li>Mang theo giấy báo dự thi và giấy tờ tùy thân hợp lệ.</li>
+            <li>Tuân thủ đầy đủ quy chế thi.</li>
+        </ol>
+    </div>
+
+    <!-- BARCODE -->
+    <div class="barcode">
+        ||| ||| || ||| | ||| || |||
+    </div>
+
+</div>
+
+</body>
+</html>
